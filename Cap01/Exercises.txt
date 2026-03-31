@@ -1,0 +1,11 @@
+1.1 Caso a lista também fosse ordenada, a resposta é log(128), isto é: 14 etapas
+
+1.2 Seguindo o mesmo princípio da lista estar ordenada, a resposta é log(256), que é: 8 etapas
+
+1.3 O(log n), isso com a agenda telefônica ordenada pelos nomes em ordem alfabética
+
+1.4 O(n)
+
+1.5 O(n)
+
+1.6 O(n)
