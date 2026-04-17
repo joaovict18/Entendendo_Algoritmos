@@ -1,0 +1,3 @@
+3.1 Há uma função chamando a outra, no caso sauda chamando sauda2, consequentemente gerando uma pilha com ambas, onde sauda2 está por cima.
+
+3.2 Ela começa a ocupar muita memória, isto pode ser solucionado através da reescrita do código por meio de Loops ou utilizando uma técnica mais avançada de recursão chamada tail recursion (recursão de cauda).

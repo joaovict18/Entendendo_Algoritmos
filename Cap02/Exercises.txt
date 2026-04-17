@@ -1,0 +1,9 @@
+2.1 Listas, visto que o tempo para inserção é de O(1) e o de leituras, O(n), combinando assim com o objetivo, onde haverá muitas inserções e poucas leituras.
+
+2.2 Listas, visto que serão adicionados e eliminados elementos a todo momento durante o uso.
+
+2.3 Uma Lista, visto que é mais fácil inserir algo no meio dela mais facilmente em comparação com os Arrays.
+
+2.4 Os Arrays terão o tempo para inserções de O(n), ou seja, o pior dos casos aqui é bem maior em comparação com as Listas. Na inserção do novo usuário, o Array será percorrido sequencialmente para que aquele também seja inserido.
+
+2.5 Mais rápida, pois acaba por combinar o melhor tanto das Listas quanto dos Arrays, onde há o Array fixo contendo as letras do alfabeto, dando assim uma rapidez quanto a essa busca, e as inserções e eliminações rápidas das Listas.
